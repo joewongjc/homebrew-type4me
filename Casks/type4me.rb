@@ -1,6 +1,6 @@
 cask "type4me" do
-  version "3.2.0"
-  sha256 "c07cceb0e47ee78feac326e1200674197bfb93c7e495a57eb3acd627ad1f6e5a"
+  version "3.3.0"
+  sha256 "ec4f2103d6d6575ae3df5fdcd8592cd6e4db0e02cf01099f02b9a176eb6f065f"
 
   url "https://github.com/joewongjc/type4me/releases/download/v#{version}/Type4Me-v#{version}-cloud.dmg"
   name "Type4Me"
